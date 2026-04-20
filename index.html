@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EditLab</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<!-- NAVBAR FIXED STRUCTURE -->
+<div class="navbar">
+    <div class="nav-inner">
+
+        <h2>EditLab</h2>
+
+        <div class="nav-links">
+            <span>Home</span>
+            <span>Lessons</span>
+            <span>About</span>
+        </div>
+
+    </div>
+</div>
+
+
+<div class="container">
+
+    
+    <div class="header">
+        <h1>Welcome to EditLab 👋</h1>
+        <p>Learn the basics of video editing step by step.</p>
+    </div>
+
+   
+    <div class="card-grid">
+
+        <div class="card" data-lesson="cuts">
+            <h2>✂️ Cuts & Trimming</h2>
+            <p>Learn how to cut clips cleanly.</p>
+        </div>
+
+        <div class="card" data-lesson="transitions">
+            <h2>🌊 Transitions</h2>
+            <p>Make smooth scene changes.</p>
+        </div>
+
+        <div class="card" data-lesson="sizing">
+            <h2>📏 Changing Size</h2>
+            <p>Resize clips like a pro.</p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="modal hidden" id="lessonModal">
+
+    <div class="modal-content">
+
+      
+        <div class="modal-header">
+            <h2 id="modalTitle">Lesson Title</h2>
+            <span class="close-btn" id="closeModal">&times;</span>
+        </div>
+
+        
+        <p id="modalText">
+            Lesson content goes here...
+        </p>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>© EditLab 2026 - Made by DangerEditz</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
