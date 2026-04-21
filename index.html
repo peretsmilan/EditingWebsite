@@ -10,76 +10,120 @@
 
 <body>
 
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
 
-<!-- NAVBAR FIXED STRUCTURE -->
-<div class="navbar">
     <div class="nav-inner">
 
         <h2>EditLab</h2>
 
         <div class="nav-links">
-            <span>Home</span>
-            <span>Lessons</span>
-            <span>About</span>
+            <span id="navHome">Home</span>
+            <span id="navLessons">Lessons</span>
+            <span id="navAbout">About</span>
         </div>
 
     </div>
+
+    <div class="nav-divider"></div>
+
+</header>
+
+<!-- ================= PROGRESS BAR ================= -->
+<div class="progress-wrap">
+    <div class="progress-container">
+        <div class="progress-bar"></div>
+    </div>
 </div>
 
+<!-- ================= MAIN CONTENT ================= -->
+<main class="container">
 
-<div class="container">
-
-    
     <div class="header">
-        <h1>Welcome to EditLab 👋</h1>
+        <h1 class="title">
+            Welcome to EditLab <span class="emoji">👋</span>
+        </h1>
         <p>Learn the basics of video editing step by step.</p>
     </div>
 
-   
-    <div class="card-grid">
+    <!-- ================= CARDS ================= -->
+    <section class="card-grid" id="lessons">
 
-        <div class="card" data-lesson="cuts">
+        <div class="card">
             <h2>✂️ Cuts & Trimming</h2>
             <p>Learn how to cut clips cleanly.</p>
         </div>
 
-        <div class="card" data-lesson="transitions">
+        <div class="card">
             <h2>🌊 Transitions</h2>
             <p>Make smooth scene changes.</p>
         </div>
 
-        <div class="card" data-lesson="sizing">
+        <div class="card">
             <h2>📏 Changing Size</h2>
             <p>Resize clips like a pro.</p>
         </div>
 
-    </div>
+    </section>
 
-</div>
+</main>
 
-
+<!-- ================= LESSON MODAL ================= -->
 <div class="modal hidden" id="lessonModal">
 
     <div class="modal-content">
 
-      
         <div class="modal-header">
             <h2 id="modalTitle">Lesson Title</h2>
             <span class="close-btn" id="closeModal">&times;</span>
         </div>
 
-        
-        <p id="modalText">
-            Lesson content goes here...
-        </p>
+        <p id="modalText">Lesson content goes here...</p>
+
+        <div class="lesson-nav">
+            <button id="prevLesson" class="nav-btn left">‹</button>
+            <button id="nextLesson" class="nav-btn right">›</button>
+        </div>
 
     </div>
 
 </div>
 
-<div class="footer">
-    <p>© EditLab 2026 - Made by DangerEditz</p>
+<!-- ================= NAV MODAL ================= -->
+<div class="modal hidden" id="navModal">
+
+    <div class="about-box">
+
+        <span class="close-btn" id="closeNavModal">&times;</span>
+
+        <h2 id="navModalTitle">Title</h2>
+        <p id="navModalText">Content...</p>
+
+        <div class="creator-box">
+
+            <img src="ytpfp.png" class="pfp">
+
+            <div class="creator-info">
+                <h3>DangerEditz</h3>
+                <p>YouTube Creator • Editor • Coder</p>
+
+                <div class="links">
+                    <a href="https://youtube.com/@DangerEditzREAL" target="_blank">YouTube</a>
+                    <a href="https://discord.gg/c6GxdGpmtj" target="_blank">Discord</a>
+                    <a href="https://github.com/peretsmilan" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
 </div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <p>© EditLab 2026 - Made by DangerEditz</p>
+</footer>
 
 <script src="script.js"></script>
 
